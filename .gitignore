@@ -1,0 +1,34 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging & build artifacts
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Testing & caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Matplotlib & OS temp files
+outputs/.mplconfig/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/

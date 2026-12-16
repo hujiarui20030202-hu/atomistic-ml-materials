@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atomistic-ml-tutorial"
+version = "0.2.0"
+description = "A Guided Graduate Course in Machine Learning for Atomistic Materials Science: Periodic Crystal Graphs, Equivariant Interatomic Potentials, Lattice Dynamics, Active Learning, and Generative Crystal Design"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    {name = "Jiarui Hu"}
+]
+dependencies = [
+    "torch>=2.1.0",
+    "torch_geometric>=2.4.0",
+    "e3nn>=0.4.4",
+    "ase>=3.22.1",
+    "pymatgen>=2024.1.26",
+    "mace-torch>=0.3.4",
+    "chgnet>=0.3.8",
+    "mp-api>=0.39.5",
+    "numpy>=1.24.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.7.0",
+    "pytest>=7.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
